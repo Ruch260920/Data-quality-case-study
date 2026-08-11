@@ -1,42 +1,3 @@
-"""
-load_to_duckdb.py
-=================
-
-Loads the data-quality pipeline output into a DuckDB database and builds the
-analytical views that Power BI consumes.
-
-Pipeline position
------------------
-    src/data_quality_pipeline.py  ->  output/processed_data_quality.xlsx
-    src/load_to_duckdb.py         ->  output/dq.duckdb  (this file)
-    sql/analytics.sql             ->  analytical views inside that database
-    Power BI                      ->  reads the views
-
-Why a database sits between Python and Power BI
------------------------------------------------
-Reading the workbook straight into Power BI works, but it pushes every
-aggregation into DAX, where it is hard to test and impossible to reuse. Landing
-the output in a database means the rule-level and record-level aggregations are
-expressed once, in SQL, and can be verified with a query rather than by reading
-a chart.
-
-Why DuckDB rather than a server database
-----------------------------------------
-The dataset is 372 rows. A client-server database would add credentials, a
-service to keep running, and a network hop, in exchange for concurrency and
-durability guarantees this workload does not need. DuckDB runs in-process and
-stores the whole database in one file that can sit next to the code. The SQL is
-close enough to standard that moving to PostgreSQL later is a connection-string
-change plus a handful of dialect fixes.
-
-Usage
------
-    pip install duckdb pandas openpyxl
-    python src/load_to_duckdb.py
-    python src/load_to_duckdb.py --verify-only
-    python src/load_to_duckdb.py --sql-only     # rebuild views, skip reload
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -47,10 +8,6 @@ from pathlib import Path
 
 import duckdb
 import pandas as pd
-
-# ---------------------------------------------------------------------------
-# Configuration
-# ---------------------------------------------------------------------------
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 WORKBOOK_PATH = PROJECT_ROOT / "output" / "processed_data_quality.xlsx"
@@ -70,12 +27,6 @@ logging.basicConfig(
     datefmt="%H:%M:%S",
 )
 log = logging.getLogger("load_to_duckdb")
-
-
-# ---------------------------------------------------------------------------
-# Column handling
-# ---------------------------------------------------------------------------
-
 def normalise_column(name: str) -> str:
     """Convert a source column name to lowercase snake_case.
 
@@ -167,12 +118,6 @@ def read_sheet(sheet_name: str, table_name: str) -> pd.DataFrame:
         log.info("  %-16s booleans: %s", "", ", ".join(booleans))
 
     return df
-
-
-# ---------------------------------------------------------------------------
-# SQL execution
-# ---------------------------------------------------------------------------
-
 def split_statements(script: str) -> list[str]:
     """Split a SQL script into statements, ignoring comments.
 
@@ -212,12 +157,6 @@ def run_analytics_sql(conn: duckdb.DuckDBPyConnection) -> None:
             raise
 
     log.info("  %d views built", len(statements))
-
-
-# ---------------------------------------------------------------------------
-# Integrity checks
-# ---------------------------------------------------------------------------
-
 def check_keys(conn: duckdb.DuckDBPyConnection) -> bool:
     """Validate the star schema's key assumptions.
 
@@ -351,11 +290,6 @@ def export_for_powerbi(conn: duckdb.DuckDBPyConnection) -> None:
                         view, str(exc).splitlines()[0])
 
     log.info("  CSV exports written to %s", export_dir)
-
-
-# ---------------------------------------------------------------------------
-# Entry point
-# ---------------------------------------------------------------------------
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
