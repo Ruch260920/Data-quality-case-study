@@ -28,3 +28,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 ~$*
+
+# Original case-study input data
+data/
