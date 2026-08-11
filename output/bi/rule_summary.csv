@@ -1,0 +1,9 @@
+rule_id,rule_name,dimension,severity,severity_weight,issue_instances,affected_records,affected_pct,pass_rate_pct,weighted_score
+C01,Missing Revenue,Completeness,High,3,91,91,24.46,75.54,273
+S03,Fiscal Period Format,Consistency,Low,1,69,69,18.55,81.45,69
+V02,Zero Revenue,Validity,Medium,2,2,2,0.54,99.46,4
+C03,Missing Company Name,Completeness,High,3,2,2,0.54,99.46,6
+S01,Country Inconsistency,Consistency,Medium,2,1,1,0.27,99.73,2
+S02,Currency Inconsistency,Consistency,High,3,1,1,0.27,99.73,3
+C02,Missing Revenue Currency,Completeness,High,3,1,1,0.27,99.73,3
+V01,Negative Revenue,Validity,High,3,1,1,0.27,99.73,3

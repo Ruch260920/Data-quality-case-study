@@ -1,0 +1,373 @@
+record_id,provider_key,company_name,fiscal_year,revenue,revenue_currency,country,outcome,issue_count,weighted_score,max_severity_weight,highest_severity,rules_violated
+13,25526,THE HENDERSON SMALLER COMPANIES INVESTMENT TRUST PLC,2021,,,United Kingdom,Requires review,1,3,3,High,C01
+61,53171,ZIGUP PLC,2019,7793490000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+64,53171,ZIGUP PLC,2022,14897460000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+112,98221,CARR'S GROUP PLC,2020,3956300000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+125,103548,COATS GROUP PLC,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+135,109305,MAJEDIE INVESTMENTS PLC,2023,,,United Kingdom,Requires review,2,4,3,High,"C01, S03"
+162,131902,ROSS GROUP PLC,2020,,,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+223,222915,RICARDO PLC,2021,,GBP,United Kingdom,Requires review,2,4,3,High,"C01, S03"
+224,222915,RICARDO PLC,2022,,GBP,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+106,91580,CASTINGS PUBLIC LIMITED COMPANY,2019,1502360000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+110,91580,CASTINGS PUBLIC LIMITED COMPANY,2023,2244140000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+178,156663,HELICAL PLC,2021,511460000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+180,156663,HELICAL PLC,2023,399050000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+193,175912,ANDREWS SYKES GROUP PLC,2021,752190000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+215,196249,CARCLO PLC,2023,1326720000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+280,AARON.NS,Aaron Industries Limited,2023,631809000.0,INR,India,Clean,0,0,0,Clean,
+281,AARON.NS,Aaron Industries Limited,2022,558054000.0,INR,India,Clean,0,0,0,Clean,
+288,AARTIDRUGS.NS,Aarti Drugs Limited,2023,25088708000.0,INR,India,Clean,0,0,0,Clean,
+296,AARTIPHARM.NS,Aarti Pharmalabs Limited,2023,18155052000.0,INR,India,Clean,0,0,0,Clean,
+327,ABBOTINDIA.NS,Abbott India Limited,2020,43075900000.0,INR,India,Clean,0,0,0,Clean,
+353,ACE.NS,Action Construction Equipment Limited,2023,29096801000.0,INR,India,Clean,0,0,0,Clean,
+99,80774,NEWBURY RACECOURSE PLC,2022,,,United Kingdom,Requires review,1,3,3,High,C01
+245,21STCENMGM.NS,Twentyfirst Century Management Services Limited,2022,-135208000.0,INR,India,Requires review,1,3,3,High,V01
+35,32762,YOUNG & CO'S BREWERY PLC,2023,3888000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+51,41424,UNILEVER PLC,2019,519800000000.0,EUR,United Kingdom,Clean,0,0,0,Clean,
+95,77536,RELX PLC,2023,91610000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+209,185647,J SAINSBURY PLC,2022,314910000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+216,211475,JAMES FISHER AND SONS PUBLIC LIMITED COMPANY,2019,6171000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+230,SE0011337708,AAK AB,2023,460280000000.0,SEK,Sweden,Clean,0,0,0,Clean,
+244,21STCENMGM.NS,Twentyfirst Century Management Services Limited,2023,349546000.0,INR,India,Clean,0,0,0,Clean,
+247,21STCENMGM.NS,Twentyfirst Century Management Services Limited,2020,73258000.0,INR,India,Clean,0,0,0,Clean,
+257,5PAISA.NS,5paisa Capital Limited,2022,2359730000.0,INR,India,Clean,0,0,0,Clean,
+265,A2ZINFRA.NS,A2Z Infra Engineering Limited,2022,3494416000.0,INR,India,Clean,0,0,0,Clean,
+266,A2ZINFRA.NS,A2Z Infra Engineering Limited,2021,3533250000.0,INR,India,Clean,0,0,0,Clean,
+270,AAATECH.NS,AAA Technologies Limited,2021,144016000.0,INR,India,Clean,0,0,0,Clean,
+271,AAATECH.NS,AAA Technologies Limited,2020,110198000.0,INR,India,Clean,0,0,0,Clean,
+332,ABFRL.NS,Aditya Birla Fashion and Retail Limited,2023,80930600000.0,INR,India,Clean,0,0,0,Clean,
+333,ABFRL.NS,Aditya Birla Fashion and Retail Limited,2022,52128000000.0,INR,India,Clean,0,0,0,Clean,
+336,ABMINTLLTD.NS,ABM International Limited,2023,936400000.0,INR,India,Clean,0,0,0,Clean,
+362,ACI.NS,Archean Chemical Industries Limited,2022,14395738000.0,INR,India,Clean,0,0,0,Clean,
+369,ACLGATI.NS,Allcargo Gati Limited,2023,16915400000.0,INR,India,Clean,0,0,0,Clean,
+77,61880,SANDERSON DESIGN GROUP PLC,2020,,,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+134,109305,MAJEDIE INVESTMENTS PLC,2022,,,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+143,113845,CRIMSON TIDE PLC,2021,,,United Kingdom,Requires review,1,3,3,High,C01
+158,124855,MPAC GROUP PLC,2021,,,United Kingdom,Requires review,1,3,3,High,C01
+172,140269,JAMES HALSTEAD PLC,2020,2386300000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+181,160314,DEWHURST GROUP PLC,2019,,,United Kingdom,Requires review,2,4,3,High,"C01, S03"
+204,184594,DAILY MAIL AND GENERAL TRUST PLC,2022,9740000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+367,ACL.NS,Andhra Cements Limited,2021,,INR,India,Requires review,1,3,3,High,C01
+11,25526,THE HENDERSON SMALLER COMPANIES INVESTMENT TRUST PLC,2019,142310000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+40,33774,JOHNSON MATTHEY PLC,2023,128430000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+67,53417,LONDON SECURITY PLC.,2020,1527230000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+83,65619,JAMES LATHAM PUBLIC LIMITED COMPANY,2021,3853680000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+94,77536,RELX PLC,2022,85530000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+128,105664,CAFFYNS PUBLIC LIMITED COMPANY,2021,319460000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+210,185647,J SAINSBURY PLC,2023,327000000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+220,211475,JAMES FISHER AND SONS PUBLIC LIMITED COMPANY,2023,4962000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+259,5PAISA.NS,5paisa Capital Limited,2020,1470630000.0,INR,India,Clean,0,0,0,Clean,
+261,63MOONS.NS,63 moons technologies limited,2022,2896778000.0,INR,India,Clean,0,0,0,Clean,
+283,AARON.NS,Aaron Industries Limited,2020,248151000.0,INR,India,Clean,0,0,0,Clean,
+286,AARTECH.NS,Aartech Solonics Limited,2021,163364000.0,INR,India,Clean,0,0,0,Clean,
+320,ABB.NS,ABB India Limited,2023,3967270000.0,INR,India,Clean,0,0,0,Clean,
+365,ACL.NS,Andhra Cements Limited,2023,2655800000.0,INR,India,Clean,0,0,0,Clean,
+372,ACLGATI.NS,Allcargo Gati Limited,2020,13111200000.0,INR,India,Clean,0,0,0,Clean,
+47,40932,HALMA PUBLIC LIMITED COMPANY,2020,,,United Kingdom,Requires review,1,3,3,High,C01
+65,53171,ZIGUP PLC,2023,18331270000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+72,53723,PEARSON PLC,2020,,,United Kingdom,Requires review,1,3,3,High,C01
+78,61880,SANDERSON DESIGN GROUP PLC,2021,1122000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+92,77536,RELX PLC,2020,,,United Kingdom,Requires review,1,3,3,High,C01
+101,82548,REACH PLC,2019,,,United Kingdom,Requires review,1,3,3,High,C01
+167,137013,SMITHS GROUP PLC,2020,25480000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+194,175912,ANDREWS SYKES GROUP PLC,2022,,,United Kingdom,Requires review,1,3,3,High,C01
+217,211475,JAMES FISHER AND SONS PUBLIC LIMITED COMPANY,2020,,GBP,United Kingdom,Requires review,1,3,3,High,C01
+236,DK0010263722,AGF AS,2021,7007562000.0,DKK,Denmark,Auto-standardised,1,1,1,Low,S03
+53,41424,UNILEVER PLC,2021,524440000000.0,EUR,United Kingdom,Clean,0,0,0,Clean,
+82,65619,JAMES LATHAM PUBLIC LIMITED COMPANY,2020,2501620000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+119,98381,SYNTHOMER PLC,2022,23839000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+186,167591,SEGRO PUBLIC LIMITED COMPANY,2019,4325000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+206,185647,J SAINSBURY PLC,2019,289930000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+232,SE0005999836,Afry AB,2021,2896778000.0,SEK,Sweden,Clean,0,0,0,Clean,
+243,20MICRONS.NS,20 Microns Limited,2020,4833124000.0,INR,India,Clean,0,0,0,Clean,
+246,21STCENMGM.NS,Twentyfirst Century Management Services Limited,2021,99744000.0,INR,India,Clean,0,0,0,Clean,
+287,AARTECH.NS,Aartech Solonics Limited,2020,109585424.0,INR,India,Clean,0,0,0,Clean,
+289,AARTIDRUGS.NS,Aarti Drugs Limited,2022,27055678000.0,INR,India,Clean,0,0,0,Clean,
+299,AARTIPHARM.NS,Aarti Pharmalabs Limited,2020,51911900000.0,INR,India,Clean,0,0,0,Clean,
+302,AARTISURF.NS,Aarti Surfactants Limited,2021,5703729000.0,INR,India,Clean,0,0,0,Clean,
+307,AARVEEDEN.NS,Aarvee Denims and Exports Ltd.,2020,2625386000.0,INR,India,Clean,0,0,0,Clean,
+334,ABFRL.NS,Aditya Birla Fashion and Retail Limited,2021,80930600000.0,INR,India,Clean,0,0,0,Clean,
+352,ACCURACY.NS,Accuracy Shipping Limited,2019,3483810000.0,INR,India,Clean,0,0,0,Clean,
+361,ACI.NS,Archean Chemical Industries Limited,2023,13039527000.0,INR,India,Clean,0,0,0,Clean,
+371,ACLGATI.NS,Allcargo Gati Limited,2021,14847400000.0,INR,India,Clean,0,0,0,Clean,
+118,98381,SYNTHOMER PLC,2021,,,United Kingdom,Requires review,1,3,3,High,C01
+157,124855,MPAC GROUP PLC,2020,837000000.0,,United Kingdom,Requires review,1,3,3,High,C02
+161,131902,ROSS GROUP PLC,2019,,,United Kingdom,Requires review,2,4,3,High,"C01, S03"
+174,140269,JAMES HALSTEAD PLC,2022,0.0,GBP,United Kingdom,Requires review,2,3,2,Medium,"S03, V02"
+182,160314,DEWHURST GROUP PLC,2020,556170000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+195,175912,ANDREWS SYKES GROUP PLC,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+205,184594,DAILY MAIL AND GENERAL TRUST PLC,2023,9974000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+1,19457,PZ CUSSONS PLC,2019,16799835000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+3,19457,PZ CUSSONS PLC,2021,11107567000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+46,40932,HALMA PUBLIC LIMITED COMPANY,2019,13384000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+89,67863,LEEDS GROUP PLC,2022,2780000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+160,124855,MPAC GROUP PLC,2023,8240000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+262,63MOONS.NS,63 moons technologies limited,2021,1597650000.0,INR,India,Clean,0,0,0,Clean,
+290,AARTIDRUGS.NS,Aarti Drugs Limited,2021,24886458000.0,INR,India,Clean,0,0,0,Clean,
+304,AARVEEDEN.NS,Aarvee Denims and Exports Ltd.,2023,844145000.0,INR,India,Clean,0,0,0,Clean,
+312,AAVAS.NS,Aavas Financiers Limited,2023,16799835000.0,INR,India,Clean,0,0,0,Clean,
+331,ABCAPITAL.NS,Aditya Birla Capital Limited,2020,43075900000.0,INR,India,Clean,0,0,0,Clean,
+370,ACLGATI.NS,Allcargo Gati Limited,2022,17174400000.0,INR,India,Clean,0,0,0,Clean,
+28,31461,MARSTON'S PLC,2021,,,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+29,31461,MARSTON'S PLC,2022,7996000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+30,31461,MARSTON'S PLC,2023,8723000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+48,40932,HALMA PUBLIC LIMITED COMPANY,2021,,,United Kingdom,Requires review,1,3,3,High,C01
+55,41424,UNILEVER PLC,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+109,91580,CASTINGS PUBLIC LIMITED COMPANY,2022,,,United Kingdom,Requires review,1,3,3,High,C01
+114,98221,CARR'S GROUP PLC,2022,1242400000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+156,124855,MPAC GROUP PLC,2019,,,United Kingdom,Requires review,1,3,3,High,C01
+191,175912,ANDREWS SYKES GROUP PLC,2019,,,United Kingdom,Requires review,1,3,3,High,C01
+212,196249,CARCLO PLC,2020,,GBP,United Kingdom,Requires review,1,3,3,High,C01
+214,196249,CARCLO PLC,2022,,GBP,United Kingdom,Requires review,1,3,3,High,C01
+15,25526,THE HENDERSON SMALLER COMPANIES INVESTMENT TRUST PLC,2023,1003670000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+66,53417,LONDON SECURITY PLC.,2019,1469200000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+97,80774,NEWBURY RACECOURSE PLC,2020,84870000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+117,98381,SYNTHOMER PLC,2020,16442000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+127,105664,CAFFYNS PUBLIC LIMITED COMPANY,2020,1650850000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+226,SE0011337708,AAK AB,2019,285100000000.0,SEK,Sweden,Clean,0,0,0,Clean,
+279,AAREYDRUGS.NS,Aarey Drugs & Pharmaceuticals Limited,2020,3478884871.0,INR,India,Clean,0,0,0,Clean,
+294,AARTIIND.NS,Aarti Industries Limited,2021,51911900000.0,INR,India,Clean,0,0,0,Clean,
+305,AARVEEDEN.NS,Aarvee Denims and Exports Ltd.,2022,2592913000.0,INR,India,Clean,0,0,0,Clean,
+315,AAVAS.NS,Aavas Financiers Limited,2020,9359479000.0,INR,India,Clean,0,0,0,Clean,
+10,23307,DIAGEO PLC,2023,235150000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+24,30226,JAMES CROPPER PUBLIC LIMITED COMPANY,2022,,,United Kingdom,Requires review,1,3,3,High,C01
+25,30226,JAMES CROPPER PUBLIC LIMITED COMPANY,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+115,98221,CARR'S GROUP PLC,2023,1432140000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+126,105664,CAFFYNS PUBLIC LIMITED COMPANY,2019,,,United Kingdom,Requires review,1,3,3,High,C01
+130,105664,CAFFYNS PUBLIC LIMITED COMPANY,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+164,131902,ROSS GROUP PLC,2022,,,United Kingdom,Requires review,2,4,3,High,"C01, S03"
+170,137013,SMITHS GROUP PLC,2023,,,United Kingdom,Requires review,2,4,3,High,"C01, S03"
+173,140269,JAMES HALSTEAD PLC,2021,2663620000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+183,160314,DEWHURST GROUP PLC,2021,,,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+201,184594,DAILY MAIL AND GENERAL TRUST PLC,2019,14106000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+235,DK0010263722,AGF AS,2020,7759804000.0,DKK,Denmark,Auto-standardised,1,1,1,Low,S03
+239,DK0010263722,AGF AS,2024,7007562000.0,DKK,Denmark,Auto-standardised,1,1,1,Low,S03
+248,360ONE.NS,360 One Wam Limited,2023,,INR,India,Requires review,1,3,3,High,C01
+37,33774,JOHNSON MATTHEY PLC,2020,156730000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+38,33774,JOHNSON MATTHEY PLC,2021,160250000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+84,65619,JAMES LATHAM PUBLIC LIMITED COMPANY,2022,4083700000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+104,82548,REACH PLC,2022,60140000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+199,177991,4IMPRINT GROUP PLC,2022,11402900000.0,USD,United Kingdom,Clean,0,0,0,Clean,
+263,63MOONS.NS,63 moons technologies limited,2020,1584008000.0,INR,India,Clean,0,0,0,Clean,
+268,AAATECH.NS,AAA Technologies Limited,2023,237946000.0,INR,India,Clean,0,0,0,Clean,
+278,AAREYDRUGS.NS,Aarey Drugs & Pharmaceuticals Limited,2021,4916097000.0,INR,India,Clean,0,0,0,Clean,
+292,AARTIIND.NS,Aarti Industries Limited,2023,61932100000.0,INR,India,Clean,0,0,0,Clean,
+297,AARTIPHARM.NS,Aarti Pharmalabs Limited,2022,19360045000.0,INR,India,Clean,0,0,0,Clean,
+301,AARTISURF.NS,Aarti Surfactants Limited,2022,5972476000.0,INR,India,Clean,0,0,0,Clean,
+322,ABB.NS,ABB India Limited,2021,68640200000.0,INR,India,Clean,0,0,0,Clean,
+22,30226,JAMES CROPPER PUBLIC LIMITED COMPANY,2020,,,United Kingdom,Requires review,1,3,3,High,C01
+33,32762,YOUNG & CO'S BREWERY PLC,2021,,,United Kingdom,Requires review,1,3,3,High,C01
+93,77536,RELX PLC,2021,,,United Kingdom,Requires review,1,3,3,High,C01
+124,103548,COATS GROUP PLC,2022,,,United Kingdom,Requires review,1,3,3,High,C01
+197,177991,4IMPRINT GROUP PLC,2020,,USD,United Kingdom,Requires review,1,3,3,High,C01
+316,ABAN.NS,Aban Offshore Limited,2023,3996650000.0,INR,Indonesia,Requires review,1,2,2,Medium,S01
+346,ACCELYA.NS,Accelya Solutions India Limited,2022,3683981000.0,INR,India,Auto-standardised,1,1,1,Low,S03
+366,ACL.NS,Andhra Cements Limited,2022,,INR,India,Requires review,1,3,3,High,C01
+43,39811,ROBINSON PLC,2021,459540000.0,EUR,United Kingdom,Clean,0,0,0,Clean,
+52,41424,UNILEVER PLC,2020,507240000000.0,EUR,United Kingdom,Clean,0,0,0,Clean,
+98,80774,NEWBURY RACECOURSE PLC,2021,148310000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+146,119351,TCLARKE PLC,2019,3346000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+176,156663,HELICAL PLC,2019,816750000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+300,AARTISURF.NS,Aarti Surfactants Limited,2023,5856154000.0,INR,India,Clean,0,0,0,Clean,
+311,AARVI.NS,Aarvi Encon Limited,2020,2001227000.0,INR,India,Clean,0,0,0,Clean,
+319,ABAN.NS,Aban Offshore Limited,2020,10694690000.0,INR,India,Clean,0,0,0,Clean,
+342,ABSLAMC.NS,Aditya Birla Sun Life AMC Limited,2021,12929616000.0,INR,India,Clean,0,0,0,Clean,
+7,23307,DIAGEO PLC,2020,176970000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+19,26351,THE BANKERS INVESTMENT TRUST PLC,2022,,,United Kingdom,Requires review,1,3,3,High,C01
+23,30226,JAMES CROPPER PUBLIC LIMITED COMPANY,2021,,,United Kingdom,Requires review,1,3,3,High,C01
+62,53171,ZIGUP PLC,2020,11094990000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+111,98221,CARR'S GROUP PLC,2019,4039050000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+113,98221,CARR'S GROUP PLC,2021,,,United Kingdom,Requires review,2,4,3,High,"C01, S03"
+120,98381,SYNTHOMER PLC,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+154,124842,PORTMEIRION GROUP PUBLIC LIMITED COMPANY,2022,,,United Kingdom,Requires review,1,3,3,High,C01
+166,137013,SMITHS GROUP PLC,2019,24980000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+168,137013,SMITHS GROUP PLC,2021,24060000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+203,184594,DAILY MAIL AND GENERAL TRUST PLC,2021,8853000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+249,360ONE.NS,360 One Wam Limited,2022,,INR,India,Requires review,1,3,3,High,C01
+36,33774,JOHNSON MATTHEY PLC,2019,145770000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+39,33774,JOHNSON MATTHEY PLC,2022,149330000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+122,103548,COATS GROUP PLC,2020,11630000000.0,USD,United Kingdom,Clean,0,0,0,Clean,
+137,112155,BISICHI PLC,2020,298050000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+144,113845,CRIMSON TIDE PLC,2022,53510000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+200,177991,4IMPRINT GROUP PLC,2023,13265000000.0,USD,United Kingdom,Clean,0,0,0,Clean,
+219,211475,JAMES FISHER AND SONS PUBLIC LIMITED COMPANY,2022,4781000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+227,SE0011337708,AAK AB,2020,279340000000.0,SEK,Sweden,Clean,0,0,0,Clean,
+231,SE0005999836,Afry AB,2020,4717626000.0,SEK,Sweden,Clean,0,0,0,Clean,
+273,AAKASH.NS,Aakash Exploration Services Limited,2022,925769270.0,INR,India,Clean,0,0,0,Clean,
+309,AARVI.NS,Aarvi Encon Limited,2022,4299906000.0,INR,India,Clean,0,0,0,Clean,
+324,ABBOTINDIA.NS,Abbott India Limited,2023,58471900000.0,INR,India,Clean,0,0,0,Clean,
+349,ACCURACY.NS,Accuracy Shipping Limited,2022,8773400000.0,INR,India,Clean,0,0,0,Clean,
+358,ACEINTEG.NS,Ace Integrated Solutions Limited,2022,69100000.0,INR,India,Clean,0,0,0,Clean,
+364,ACI.NS,Archean Chemical Industries Limited,2020,7385050000.0,INR,India,Clean,0,0,0,Clean,
+368,ACL.NS,Andhra Cements Limited,2020,1027000.0,INR,India,Clean,0,0,0,Clean,
+20,26351,THE BANKERS INVESTMENT TRUST PLC,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+63,53171,ZIGUP PLC,2021,,,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+155,124842,PORTMEIRION GROUP PUBLIC LIMITED COMPANY,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+185,160314,DEWHURST GROUP PLC,2023,,,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+187,167591,SEGRO PUBLIC LIMITED COMPANY,2020,,,United Kingdom,Requires review,1,3,3,High,C01
+225,222915,RICARDO PLC,2023,4452000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+21,30226,JAMES CROPPER PUBLIC LIMITED COMPANY,2019,1046670000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+87,67863,LEEDS GROUP PLC,2020,330130000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+149,119351,TCLARKE PLC,2022,4260000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+152,124842,PORTMEIRION GROUP PUBLIC LIMITED COMPANY,2020,878540000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+218,211475,JAMES FISHER AND SONS PUBLIC LIMITED COMPANY,2021,4941000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+228,SE0011337708,AAK AB,2021,354520000000.0,SEK,Sweden,Clean,0,0,0,Clean,
+254,3IINFOLTD.NS,3i Infotech Limited,2021,6770100000.0,INR,India,Clean,0,0,0,Clean,
+260,63MOONS.NS,63 moons technologies limited,2023,4717626000.0,INR,India,Clean,0,0,0,Clean,
+264,A2ZINFRA.NS,A2Z Infra Engineering Limited,2023,3884880000.0,INR,India,Clean,0,0,0,Clean,
+317,ABAN.NS,Aban Offshore Limited,2022,3967270000.0,INR,India,Clean,0,0,0,Clean,
+325,ABBOTINDIA.NS,Abbott India Limited,2022,53467300000.0,INR,India,Clean,0,0,0,Clean,
+355,ACE.NS,Action Construction Equipment Limited,2021,16295800000.0,INR,India,Clean,0,0,0,Clean,
+357,ACEINTEG.NS,Ace Integrated Solutions Limited,2023,91400000.0,INR,India,Clean,0,0,0,Clean,
+359,ACEINTEG.NS,Ace Integrated Solutions Limited,2021,87400000.0,INR,India,Clean,0,0,0,Clean,
+17,26351,THE BANKERS INVESTMENT TRUST PLC,2020,,,United Kingdom,Requires review,1,3,3,High,C01
+59,51702,DANIEL THWAITES PUBLIC LIMITED COMPANY,2022,,,United Kingdom,Requires review,1,3,3,High,C01
+76,61880,SANDERSON DESIGN GROUP PLC,2019,,,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+102,82548,REACH PLC,2020,,,United Kingdom,Requires review,1,3,3,High,C01
+138,112155,BISICHI PLC,2021,,,United Kingdom,Requires review,1,3,3,High,C01
+139,112155,BISICHI PLC,2022,,,United Kingdom,Requires review,1,3,3,High,C01
+2,19457,PZ CUSSONS PLC,2020,13555177000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+18,26351,THE BANKERS INVESTMENT TRUST PLC,2021,350270000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+49,40932,HALMA PUBLIC LIMITED COMPANY,2022,15253000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+71,53723,PEARSON PLC,2019,38690000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+86,67863,LEEDS GROUP PLC,2019,350670000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+88,67863,LEEDS GROUP PLC,2021,295900000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+107,91580,CASTINGS PUBLIC LIMITED COMPANY,2020,1386670000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+129,105664,CAFFYNS PUBLIC LIMITED COMPANY,2022,2514260000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+140,112155,BISICHI PLC,2023,492530000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+190,167591,SEGRO PUBLIC LIMITED COMPANY,2023,7490000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+207,185647,J SAINSBURY PLC,2020,290480000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+208,185647,J SAINSBURY PLC,2021,298950000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+318,ABAN.NS,Aban Offshore Limited,2021,5983390000.0,INR,India,Clean,0,0,0,Clean,
+328,ABCAPITAL.NS,Aditya Birla Capital Limited,2023,58471900000.0,INR,India,Clean,0,0,0,Clean,
+338,ABMINTLLTD.NS,ABM International Limited,2021,1269854000.0,INR,India,Clean,0,0,0,Clean,
+341,ABSLAMC.NS,Aditya Birla Sun Life AMC Limited,2022,12266100000.0,INR,India,Clean,0,0,0,Clean,
+354,ACE.NS,Action Construction Equipment Limited,2022,21574097000.0,INR,India,Clean,0,0,0,Clean,
+356,ACE.NS,Action Construction Equipment Limited,2020,12246444000.0,INR,India,Clean,0,0,0,Clean,
+27,31461,MARSTON'S PLC,2020,,,United Kingdom,Requires review,2,4,3,High,"C01, S03"
+79,61880,SANDERSON DESIGN GROUP PLC,2022,,,United Kingdom,Requires review,2,4,3,High,"C01, S03"
+90,67863,LEEDS GROUP PLC,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+100,80774,NEWBURY RACECOURSE PLC,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+103,82548,REACH PLC,2021,,,United Kingdom,Requires review,1,3,3,High,C01
+131,109305,MAJEDIE INVESTMENTS PLC,2019,80490000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+148,119351,TCLARKE PLC,2021,,,United Kingdom,Requires review,1,3,3,High,C01
+150,119351,TCLARKE PLC,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+151,124842,PORTMEIRION GROUP PUBLIC LIMITED COMPANY,2019,,,United Kingdom,Requires review,1,3,3,High,C01
+171,140269,JAMES HALSTEAD PLC,2019,0.0,GBP,United Kingdom,Requires review,2,3,2,Medium,"V02, S03"
+175,140269,JAMES HALSTEAD PLC,2023,3035620000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+184,160314,DEWHURST GROUP PLC,2022,575650000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+196,177991,4IMPRINT GROUP PLC,2019,,,United Kingdom,Requires review,1,3,3,High,C01
+238,DK0010263722,AGF AS,2023,4833124000.0,DKK,Denmark,Auto-standardised,1,1,1,Low,S03
+4,19457,PZ CUSSONS PLC,2022,9359479000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+5,19457,PZ CUSSONS PLC,2023,16799835000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+32,32762,YOUNG & CO'S BREWERY PLC,2020,906000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+96,80774,NEWBURY RACECOURSE PLC,2019,198410000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+105,82548,REACH PLC,2023,5686000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+123,103548,COATS GROUP PLC,2021,11633000000.0,USD,United Kingdom,Clean,0,0,0,Clean,
+145,113845,CRIMSON TIDE PLC,2023,61550000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+189,167591,SEGRO PUBLIC LIMITED COMPANY,2022,6690000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+234,SE0005999836,Afry AB,2023,1584008000.0,SEK,Sweden,Clean,0,0,0,Clean,
+242,20MICRONS.NS,20 Microns Limited,2021,6114427000.0,INR,India,Clean,0,0,0,Clean,
+250,360ONE.NS,360 One Wam Limited,2021,14946400000.0,INR,India,Clean,0,0,0,Clean,
+251,360ONE.NS,360 One Wam Limited,2020,11459810000.0,INR,India,Clean,0,0,0,Clean,
+267,A2ZINFRA.NS,A2Z Infra Engineering Limited,2020,4140549000.0,INR,India,Clean,0,0,0,Clean,
+285,AARTECH.NS,Aartech Solonics Limited,2022,216880000.0,INR,India,Clean,0,0,0,Clean,
+329,ABCAPITAL.NS,Aditya Birla Capital Limited,2022,53467300000.0,INR,India,Clean,0,0,0,Clean,
+337,ABMINTLLTD.NS,ABM International Limited,2022,853700000.0,INR,India,Clean,0,0,0,Clean,
+6,23307,DIAGEO PLC,2019,192940000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+12,25526,THE HENDERSON SMALLER COMPANIES INVESTMENT TRUST PLC,2020,,,United Kingdom,Requires review,1,3,3,High,C01
+26,31461,MARSTON'S PLC,2019,,,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+159,124855,MPAC GROUP PLC,2022,,,United Kingdom,Requires review,1,3,3,High,C01
+163,131902,ROSS GROUP PLC,2021,,,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+198,177991,4IMPRINT GROUP PLC,2021,,USD,United Kingdom,Requires review,1,3,3,High,C01
+202,184594,DAILY MAIL AND GENERAL TRUST PLC,2020,,GBP,United Kingdom,Requires review,2,4,3,High,"C01, S03"
+222,222915,RICARDO PLC,2020,3520000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+240,20MICRONS.NS,20 Microns Limited,2023,7759804000.0,DKK,India,Requires review,1,3,3,High,S02
+45,39811,ROBINSON PLC,2023,496700000.0,EUR,United Kingdom,Clean,0,0,0,Clean,
+58,51702,DANIEL THWAITES PUBLIC LIMITED COMPANY,2021,960000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+116,98381,SYNTHOMER PLC,2019,14591000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+211,196249,CARCLO PLC,2019,1105060000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+233,SE0005999836,Afry AB,2022,1597650000.0,SEK,Sweden,Clean,0,0,0,Clean,
+256,5PAISA.NS,5paisa Capital Limited,2023,2593660000.0,INR,India,Clean,0,0,0,Clean,
+275,AAKASH.NS,Aakash Exploration Services Limited,2020,597732130.0,INR,India,Clean,0,0,0,Clean,
+326,ABBOTINDIA.NS,Abbott India Limited,2021,49103000000.0,INR,India,Clean,0,0,0,Clean,
+339,ABMINTLLTD.NS,ABM International Limited,2020,1286165000.0,INR,India,Clean,0,0,0,Clean,
+340,ABSLAMC.NS,Aditya Birla Sun Life AMC Limited,2023,13531900000.0,INR,India,Clean,0,0,0,Clean,
+350,ACCURACY.NS,Accuracy Shipping Limited,2021,8244510000.0,INR,India,Clean,0,0,0,Clean,
+8,23307,DIAGEO PLC,2021,191530000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+74,53723,PEARSON PLC,2022,,,United Kingdom,Requires review,1,3,3,High,C01
+108,91580,CASTINGS PUBLIC LIMITED COMPANY,2021,,,United Kingdom,Requires review,1,3,3,High,C01
+132,109305,MAJEDIE INVESTMENTS PLC,2020,,,United Kingdom,Requires review,2,4,3,High,"C01, S03"
+165,131902,ROSS GROUP PLC,2023,,,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+169,137013,SMITHS GROUP PLC,2022,,,United Kingdom,Requires review,2,4,3,High,"C01, S03"
+177,156663,HELICAL PLC,2020,,,United Kingdom,Requires review,1,3,3,High,C01
+237,DK0010263722,AGF AS,2022,6114427000.0,DKK,Denmark,Auto-standardised,1,1,1,Low,S03
+344,ACCELYA.NS,Accelya Solutions India Limited,2024,5111377000.0,INR,India,Auto-standardised,1,1,1,Low,S03
+41,39811,ROBINSON PLC,2019,350850000.0,EUR,United Kingdom,Clean,0,0,0,Clean,
+54,41424,UNILEVER PLC,2022,600730000000.0,EUR,United Kingdom,Clean,0,0,0,Clean,
+70,53417,LONDON SECURITY PLC.,2023,2197050000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+85,65619,JAMES LATHAM PUBLIC LIMITED COMPANY,2023,3665140000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+121,103548,COATS GROUP PLC,2019,14147000000.0,USD,United Kingdom,Clean,0,0,0,Clean,
+153,124842,PORTMEIRION GROUP PUBLIC LIMITED COMPANY,2021,1060180000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+179,156663,HELICAL PLC,2022,498480000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+188,167591,SEGRO PUBLIC LIMITED COMPANY,2021,5460000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+192,175912,ANDREWS SYKES GROUP PLC,2020,672590000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+229,SE0011337708,AAK AB,2022,504250000000.0,SEK,Sweden,Clean,0,0,0,Clean,
+255,3IINFOLTD.NS,3i Infotech Limited,2020,6086200000.0,INR,India,Clean,0,0,0,Clean,
+258,5PAISA.NS,5paisa Capital Limited,2021,2159730000.0,INR,India,Clean,0,0,0,Clean,
+269,AAATECH.NS,AAA Technologies Limited,2022,230004000.0,INR,India,Clean,0,0,0,Clean,
+282,AARON.NS,Aaron Industries Limited,2021,377292000.0,INR,India,Clean,0,0,0,Clean,
+295,AARTIIND.NS,Aarti Industries Limited,2020,43052200000.0,INR,India,Clean,0,0,0,Clean,
+298,AARTIPHARM.NS,Aarti Pharmalabs Limited,2021,11920336000.0,INR,India,Clean,0,0,0,Clean,
+303,AARTISURF.NS,Aarti Surfactants Limited,2020,4632729000.0,INR,India,Clean,0,0,0,Clean,
+321,ABB.NS,ABB India Limited,2022,84984100000.0,INR,India,Clean,0,0,0,Clean,
+323,ABB.NS,ABB India Limited,2020,57571700000.0,INR,India,Clean,0,0,0,Clean,
+330,ABCAPITAL.NS,Aditya Birla Capital Limited,2021,49103000000.0,INR,India,Clean,0,0,0,Clean,
+335,ABFRL.NS,Aditya Birla Fashion and Retail Limited,2020,52128000000.0,INR,India,Clean,0,0,0,Clean,
+360,ACEINTEG.NS,Ace Integrated Solutions Limited,2020,66403021.0,INR,India,Clean,0,0,0,Clean,
+9,23307,DIAGEO PLC,2022,224480000000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+31,32762,YOUNG & CO'S BREWERY PLC,2019,,,United Kingdom,Requires review,1,3,3,High,C01
+50,40932,HALMA PUBLIC LIMITED COMPANY,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+60,51702,DANIEL THWAITES PUBLIC LIMITED COMPANY,2023,,,United Kingdom,Requires review,1,3,3,High,C01
+91,77536,RELX PLC,2019,,,United Kingdom,Requires review,1,3,3,High,C01
+133,109305,MAJEDIE INVESTMENTS PLC,2021,61480000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+136,112155,BISICHI PLC,2019,,,United Kingdom,Requires review,1,3,3,High,C01
+221,222915,RICARDO PLC,2019,,GBP,United Kingdom,Requires review,2,4,3,High,"S03, C01"
+293,AARTIIND.NS,Aarti Industries Limited,2022,,INR,India,Requires review,1,3,3,High,C01
+42,39811,ROBINSON PLC,2020,372030000.0,EUR,United Kingdom,Clean,0,0,0,Clean,
+56,51702,DANIEL THWAITES PUBLIC LIMITED COMPANY,2019,981000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+241,20MICRONS.NS,20 Microns Limited,2022,7007562000.0,INR,India,Clean,0,0,0,Clean,
+272,AAKASH.NS,Aakash Exploration Services Limited,2023,922326130.0,INR,India,Clean,0,0,0,Clean,
+276,AAREYDRUGS.NS,Aarey Drugs & Pharmaceuticals Limited,2023,3951029000.0,INR,India,Clean,0,0,0,Clean,
+277,AAREYDRUGS.NS,Aarey Drugs & Pharmaceuticals Limited,2022,4128498000.0,INR,India,Clean,0,0,0,Clean,
+284,AARTECH.NS,Aartech Solonics Limited,2023,327441000.0,INR,India,Clean,0,0,0,Clean,
+291,AARTIDRUGS.NS,Aarti Drugs Limited,2020,21547798000.0,INR,India,Clean,0,0,0,Clean,
+314,AAVAS.NS,Aavas Financiers Limited,2021,11107567000.0,INR,India,Clean,0,0,0,Clean,
+57,51702,DANIEL THWAITES PUBLIC LIMITED COMPANY,2020,,,United Kingdom,Requires review,1,3,3,High,C01
+80,61880,SANDERSON DESIGN GROUP PLC,2023,1919780000.0,GBP,United Kingdom,Auto-standardised,1,1,1,Low,S03
+141,113845,,2019,,,United Kingdom,Requires review,2,6,3,High,"C03, C01"
+142,113845,,2020,35420000.0,GBP,United Kingdom,Requires review,1,3,3,High,C03
+345,ACCELYA.NS,Accelya Solutions India Limited,2023,4693627000.0,INR,India,Auto-standardised,1,1,1,Low,S03
+347,ACCELYA.NS,Accelya Solutions India Limited,2021,2903658000.0,INR,India,Auto-standardised,1,1,1,Low,S03
+14,25526,THE HENDERSON SMALLER COMPANIES INVESTMENT TRUST PLC,2022,243900000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+16,26351,THE BANKERS INVESTMENT TRUST PLC,2019,317520000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+34,32762,YOUNG & CO'S BREWERY PLC,2022,3689000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+44,39811,ROBINSON PLC,2022,505290000.0,EUR,United Kingdom,Clean,0,0,0,Clean,
+68,53417,LONDON SECURITY PLC.,2021,1666340000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+69,53417,LONDON SECURITY PLC.,2022,1888980000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+73,53723,PEARSON PLC,2021,34280000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+75,53723,PEARSON PLC,2023,36740000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+81,65619,JAMES LATHAM PUBLIC LIMITED COMPANY,2019,2471000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+147,119351,TCLARKE PLC,2020,2319000000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+213,196249,CARCLO PLC,2021,1075640000.0,GBP,United Kingdom,Clean,0,0,0,Clean,
+252,3IINFOLTD.NS,3i Infotech Limited,2023,8138800000.0,INR,India,Clean,0,0,0,Clean,
+253,3IINFOLTD.NS,3i Infotech Limited,2022,7291100000.0,INR,India,Clean,0,0,0,Clean,
+274,AAKASH.NS,Aakash Exploration Services Limited,2021,768766480.0,INR,India,Clean,0,0,0,Clean,
+306,AARVEEDEN.NS,Aarvee Denims and Exports Ltd.,2021,4098987000.0,INR,India,Clean,0,0,0,Clean,
+308,AARVI.NS,Aarvi Encon Limited,2023,3997643000.0,INR,India,Clean,0,0,0,Clean,
+310,AARVI.NS,Aarvi Encon Limited,2021,2834715000.0,INR,India,Clean,0,0,0,Clean,
+313,AAVAS.NS,Aavas Financiers Limited,2022,13555177000.0,INR,India,Clean,0,0,0,Clean,
+343,ABSLAMC.NS,Aditya Birla Sun Life AMC Limited,2020,10679071000.0,INR,India,Clean,0,0,0,Clean,
+348,ACCURACY.NS,Accuracy Shipping Limited,2023,5111377000.0,INR,India,Clean,0,0,0,Clean,
+351,ACCURACY.NS,Accuracy Shipping Limited,2020,3747320000.0,INR,India,Clean,0,0,0,Clean,
+363,ACI.NS,Archean Chemical Industries Limited,2021,11295843000.0,INR,India,Clean,0,0,0,Clean,

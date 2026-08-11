@@ -1,0 +1,9 @@
+rule_rank,rule_id,rule_name,dimension,severity,issue_instances,share_pct,running_instances,cumulative_pct,within_top_80_pct
+1,C01,Missing Revenue,Completeness,High,91,54.17,91,54.17,true
+2,S03,Fiscal Period Format,Consistency,Low,69,41.07,160,95.24,false
+3,C03,Missing Company Name,Completeness,High,2,1.19,162,96.43,false
+4,V02,Zero Revenue,Validity,Medium,2,1.19,164,97.62,false
+5,C02,Missing Revenue Currency,Completeness,High,1,0.6,165,98.21,false
+6,S01,Country Inconsistency,Consistency,Medium,1,0.6,166,98.81,false
+7,S02,Currency Inconsistency,Consistency,High,1,0.6,167,99.4,false
+8,V01,Negative Revenue,Validity,High,1,0.6,168,100.0,false

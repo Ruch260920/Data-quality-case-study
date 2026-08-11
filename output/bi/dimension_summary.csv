@@ -1,0 +1,4 @@
+dimension,issue_instances,affected_records,rules_in_dimension,weighted_score,high_or_critical,avg_severity_weight
+Completeness,94,93,3,282,94,3.0
+Consistency,71,71,3,74,1,1.04
+Validity,3,3,2,7,1,2.33

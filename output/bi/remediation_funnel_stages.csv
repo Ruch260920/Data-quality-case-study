@@ -1,0 +1,4 @@
+stage_sort,stage,stage_description,records
+1,Clean,No rule violations,232
+2,Auto-standardised,Corrected by the pipeline without human input,42
+3,Requires review,Escalated because automated correction was not considered safe,98
