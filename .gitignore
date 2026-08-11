@@ -1,0 +1,30 @@
+# Python environment
+.ven/
+venv/
+__pycache__/
+*.pyc
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.duckdb
+*.db
+
+# Power BI
+*.pbix
+*.pbit
+
+# Generated BI exports
+output/bi/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Temporary files
+*.tmp
+~$*
